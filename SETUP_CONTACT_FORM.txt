@@ -1,0 +1,44 @@
+╔══════════════════════════════════════════════════════════╗
+║    ACTIVATE CONTACT FORM → SENDS TO YOUR GMAIL           ║
+╠══════════════════════════════════════════════════════════╣
+║                                                          ║
+║  1. Sign up FREE at: https://www.emailjs.com             ║
+║                                                          ║
+║  2. Add Service → Gmail                                  ║
+║     → Connect: ajaysubbumane500@gmail.com                ║
+║     → Copy the SERVICE ID                                ║
+║                                                          ║
+║  3. Email Templates → New Template                       ║
+║     Subject : {{subject}}                                ║
+║     Body    :                                            ║
+║       From: {{from_name}} ({{from_email}})               ║
+║       ─────────────────────────────────                  ║
+║       {{message}}                                        ║
+║     To email: ajaysubbumane500@gmail.com                 ║
+║     Save → Copy TEMPLATE ID                              ║
+║                                                          ║
+║  4. Account → API Keys → Copy PUBLIC KEY                 ║
+║                                                          ║
+║  5. Open index.html in Notepad/VS Code                   ║
+║     Find these 3 lines (near bottom of file):            ║
+║                                                          ║
+║     const EJ_KEY  = 'YOUR_PUBLIC_KEY';                   ║
+║     const EJ_SVC  = 'YOUR_SERVICE_ID';                   ║
+║     const EJ_TPL  = 'YOUR_TEMPLATE_ID';                  ║
+║                                                          ║
+║     Replace with your real values. Save. Done!           ║
+║                                                          ║
+║  ⚡ Until then: the form opens Gmail compose as fallback  ║
+╚══════════════════════════════════════════════════════════╝
+
+DEPLOY FOR FREE:
+  GitHub Pages → create repo "ajay-ms20.github.io", upload index.html
+  Netlify      → drag & drop the folder at netlify.com
+  Vercel       → import GitHub repo at vercel.com
+
+ADD YOUR CV:
+  Rename your PDF exactly to: AJAY_CV.pdf
+  Place it in the same folder as index.html
+
+NOTE: Your photo is already embedded in the HTML file.
+No separate image file needed!
